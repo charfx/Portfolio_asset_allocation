@@ -36,11 +36,11 @@ MONTE_CARLO_HORIZON_DAYS = 250
 
 
 INITIAL_WEIGHTS = {
-    "ENNAKL": 0.14,
-    "COLORADO": 0.14,
-    "ADI": 0.14,
-    "CMGP": 0.14,
-    "TGCC": 0.14,
-    "HPS": 0.14,
-    "Disway": 0.16,
+    "ENNAKL": 0.1628,
+    "COLORADO": 0.1628,
+    "ADI": 0, # annulle du portfeuil suite au mauvais quant variables . 
+    "CMGP": 0.1628,
+    "TGCC": 0.1488,
+    "HPS": 0.2,
+    "Disway": 0.1628,
 }
